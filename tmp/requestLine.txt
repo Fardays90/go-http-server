@@ -1,0 +1,7 @@
+Listening port :42069
+Connection has been accepted
+Request Line: 
+- Method: GET
+- Target: /someResource
+- Version: 1.1
+Client closed the connection
